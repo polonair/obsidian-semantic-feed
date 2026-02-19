@@ -1,0 +1,10 @@
+{
+  "id": "semantic-feed",
+  "name": "Semantic Feed",
+  "version": "0.0.1",
+  "minAppVersion": "1.4.0",
+  "description": "Semantic feed of notes based on embeddings",
+  "author": "Amarin",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
