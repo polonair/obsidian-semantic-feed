@@ -1,0 +1,39 @@
+.semantic-feed-view {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	gap: 12px;
+	padding: 12px;
+	box-sizing: border-box;
+}
+
+.semantic-feed-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.semantic-feed-header h2 {
+	margin: 0;
+	font-size: 1.2rem;
+}
+
+.semantic-feed-random-button {
+	cursor: pointer;
+}
+
+.semantic-feed-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	overflow-y: auto;
+	padding-right: 4px;
+}
+
+.semantic-feed-card {
+	padding: 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	background: var(--background-secondary);
+}
